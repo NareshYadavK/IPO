@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T17:50:52+05:30",
+ "updatedAt": "2026-12-18T23:19:01+05:30",
  "source": "NSE consolidated bid details (nseindia.com)",
  "ipos": [
   {
@@ -16,8 +16,8 @@
    "issueSize": "42367648",
    "overall": {
     "offered": 4.23676487,
-    "bid": 2.2517048,
-    "times": 5.314677840979042
+    "bid": 2.253343048,
+    "times": 5.3185464531805025
    },
    "categories": {
     "qib": {
@@ -30,8 +30,8 @@
     "nii": {
      "label": "Non Institutional Investors",
      "offered": 9167648.0,
-     "bid": 148312528.0,
-     "times": 16.1778,
+     "bid": 148348512.0,
+     "times": 16.1817,
      "applications": null
     },
     "bnii": {
@@ -51,26 +51,26 @@
     "snii": {
      "label": "Non Institutional Investors(Bid amount of more than Two Lakh Rupees upto Ten Lakh Rupees)",
      "offered": 3055882.0,
-     "bid": 41079584.0,
-     "times": 13.4428,
+     "bid": 41115568.0,
+     "times": 13.4546,
      "applications": null
     },
     "retail": {
      "label": "Retail Individual Investors(RIIs)",
      "offered": 21391177.0,
-     "bid": 130202384.0,
-     "times": 6.0867,
+     "bid": 130358176.0,
+     "times": 6.094,
      "applications": null
     },
     "total": {
      "label": "Total",
      "offered": 4.23676487,
-     "bid": 3.166153128,
-     "times": 7.473,
+     "bid": 3.168070888,
+     "times": 7.4776,
      "applications": null
     }
    },
-   "updatedAt": "2026-12-18T17:50:52+05:30"
+   "updatedAt": "2026-12-18T23:19:01+05:30"
   },
   {
    "symbol": "SVATANTRA",
@@ -86,8 +86,8 @@
    "issueSize": "142828578",
    "overall": {
     "offered": 1.428285788,
-    "bid": 1.432498888,
-    "times": 1.0029497598162742
+    "bid": 1.432516568,
+    "times": 1.0029621382914
    },
    "categories": {
     "qib": {
@@ -128,26 +128,26 @@
     "retail": {
      "label": "Retail Individual Investors(RIIs)",
      "offered": 70770672.0,
-     "bid": 75711336.0,
+     "bid": 75712968.0,
      "times": 1.0698,
      "applications": null
     },
     "employee": {
      "label": "Employees",
      "offered": 1287234.0,
-     "bid": 1620032.0,
-     "times": 1.2585,
+     "bid": 1620168.0,
+     "times": 1.2586,
      "applications": null
     },
     "total": {
      "label": "Total",
      "offered": 1.428285788,
-     "bid": 3.304158088,
+     "bid": 3.304175768,
      "times": 2.3134,
      "applications": null
     }
    },
-   "updatedAt": "2026-12-18T17:50:52+05:30"
+   "updatedAt": "2026-12-18T23:19:01+05:30"
   },
   {
    "symbol": "APPLCONTNR",
@@ -217,7 +217,7 @@
      "applications": null
     }
    },
-   "updatedAt": "2026-12-18T17:50:52+05:30"
+   "updatedAt": "2026-12-18T23:19:01+05:30"
   },
   {
    "symbol": "CARLINDIA",
@@ -287,7 +287,7 @@
      "applications": null
     }
    },
-   "updatedAt": "2026-12-18T17:50:52+05:30"
+   "updatedAt": "2026-12-18T23:19:01+05:30"
   },
   {
    "symbol": "HOTELPOLO",
@@ -357,7 +357,7 @@
      "applications": null
     }
    },
-   "updatedAt": "2026-12-18T17:50:52+05:30"
+   "updatedAt": "2026-12-18T23:19:01+05:30"
   },
   {
    "symbol": "UJINPHARMA",
@@ -427,7 +427,7 @@
      "applications": null
     }
    },
-   "updatedAt": "2026-12-18T17:50:52+05:30"
+   "updatedAt": "2026-12-18T23:19:01+05:30"
   },
   {
    "symbol": "HARITIND",
@@ -490,7 +490,7 @@
      "applications": null
     }
    },
-   "updatedAt": "2026-12-18T17:50:52+05:30"
+   "updatedAt": "2026-12-18T23:19:01+05:30"
   },
   {
    "symbol": "ANJALILAB",
@@ -560,7 +560,7 @@
      "applications": null
     }
    },
-   "updatedAt": "2026-12-18T17:50:52+05:30"
+   "updatedAt": "2026-12-18T23:19:01+05:30"
   },
   {
    "symbol": "NDRINVIT",
@@ -583,19 +583,19 @@
     "individual": {
      "label": "Individuals Investors / NRI and HUF",
      "offered": null,
-     "bid": 1006413.0,
+     "bid": 1220138.0,
      "times": null,
      "applications": null
     },
     "total": {
      "label": "Total",
      "offered": 28645845.0,
-     "bid": 1113636.0,
-     "times": 0.04,
+     "bid": 1327361.0,
+     "times": 0.05,
      "applications": null
     }
    },
-   "updatedAt": "2026-12-18T17:50:52+05:30"
+   "updatedAt": "2026-12-18T23:19:01+05:30"
   }
  ]
 }
