@@ -1,0 +1,115 @@
+{
+ "updatedAt": "2026-12-18T17:30:00+05:30",
+ "source": "Sample data \u2014 replaced automatically on the first GitHub Actions run",
+ "ipos": [
+  {
+   "symbol": "DEMOMAIN",
+   "name": "Demo Mainboard Ltd (sample data)",
+   "demo": true,
+   "series": "EQ",
+   "type": "MAINBOARD",
+   "open": "2026-12-16",
+   "close": "2026-12-18",
+   "status": "Active",
+   "priceLow": 400,
+   "priceHigh": 420,
+   "lotSize": 35,
+   "categories": {
+    "qib": {
+     "label": "Qualified Institutional Buyers(QIBs)",
+     "offered": 2400000,
+     "bid": 120000000,
+     "times": 50.0,
+     "applications": null
+    },
+    "nii": {
+     "label": "Non Institutional Investors",
+     "offered": 1800000,
+     "bid": 72000000,
+     "times": 40.0,
+     "applications": null
+    },
+    "bnii": {
+     "label": "Bid size more than Rs.10 lakhs",
+     "offered": 1200000,
+     "bid": 54000000,
+     "times": 45.0,
+     "applications": null
+    },
+    "snii": {
+     "label": "Bid size between Rs.2 lakhs and Rs.10 lakhs",
+     "offered": 600000,
+     "bid": 18000000,
+     "times": 30.0,
+     "applications": null
+    },
+    "retail": {
+     "label": "Retail Individual Investors(RIIs)",
+     "offered": 4200000,
+     "bid": 63000000,
+     "times": 15.0,
+     "applications": null
+    },
+    "employee": {
+     "label": "Employees",
+     "offered": 50000,
+     "bid": 150000,
+     "times": 3.0,
+     "applications": null
+    },
+    "total": {
+     "label": "Total",
+     "offered": 8450000,
+     "bid": 255150000,
+     "times": 30.1953,
+     "applications": null
+    }
+   },
+   "updatedAt": "2026-12-18T17:30:00+05:30"
+  },
+  {
+   "symbol": "DEMOSME",
+   "name": "Demo SME Ltd (sample data)",
+   "demo": true,
+   "series": "SME",
+   "type": "SME",
+   "open": "2026-12-17",
+   "close": "2026-12-19",
+   "status": "Active",
+   "priceLow": 114,
+   "priceHigh": 120,
+   "lotSize": 1200,
+   "categories": {
+    "qib": {
+     "label": "Qualified Institutional Buyers(QIBs)",
+     "offered": 700000,
+     "bid": 35000000,
+     "times": 50.0,
+     "applications": null
+    },
+    "nii": {
+     "label": "Non Institutional Investors",
+     "offered": 520000,
+     "bid": 15600000,
+     "times": 30.0,
+     "applications": null
+    },
+    "individual": {
+     "label": "Individual Investors",
+     "offered": 1200000,
+     "bid": 48000000,
+     "times": 40.0,
+     "applications": null
+    },
+    "total": {
+     "label": "Total",
+     "offered": 2420000,
+     "bid": 98600000,
+     "times": 40.7438,
+     "applications": null
+    }
+   },
+   "updatedAt": "2026-12-18T17:30:00+05:30"
+  }
+ ]
+}

@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IPO Allotment Odds — live allotment probability for Indian IPOs</title>
+  <meta name="description" content="Estimate your chance of IPO allotment by category (Retail, sNII, bNII, Employee, Shareholder, SME Individual) from live subscription data.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23f59e0b'/><text x='16' y='22' font-size='16' text-anchor='middle' font-family='sans-serif' font-weight='700' fill='%23111'>%25</text></svg>">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo">%</span>
+      <div>
+        <h1>IPO Allotment Odds</h1>
+        <p class="tag">Live allotment probability from public subscription data</p>
+      </div>
+    </div>
+    <div class="live">
+      <span id="liveDot" class="dot"></span>
+      <span id="liveText">Loading…</span>
+      <button id="refreshBtn" class="btn ghost small" title="Refresh now">↻ Refresh</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <aside class="sidebar">
+      <div class="side-head">
+        <input id="search" type="search" placeholder="Search IPO…" aria-label="Search IPO">
+        <div class="seg" id="typeFilter" role="tablist">
+          <button data-f="ALL" class="on">All</button>
+          <button data-f="MAINBOARD">Mainboard</button>
+          <button data-f="SME">SME</button>
+        </div>
+      </div>
+      <ul id="ipoList" class="ipo-list"></ul>
+      <button id="addManual" class="btn block">＋ Analyse an IPO manually</button>
+      <p class="hint">Use manual mode to paste the very latest numbers from the NSE/BSE bid-details page or to analyse any IPO not listed here.</p>
+    </aside>
+
+    <section id="detail" class="detail">
+      <div class="empty">Select an IPO to see your allotment chances.</div>
+    </section>
+  </main>
+
+  <section class="method" id="method">
+    <h2>How the probability is calculated</h2>
+    <div class="method-grid">
+      <div>
+        <h3>Lottery categories</h3>
+        <p>When Retail, sNII, bNII, Shareholder, Employee or SME Individual is oversubscribed, SEBI rules allot the <b>minimum application</b> to as many applicants as possible, chosen by lottery. So:</p>
+        <pre>Max winners   = shares reserved ÷ minimum allotment
+Applications  = shares bid ÷ average application size
+P(allotment)  = min(1, Max winners ÷ Applications)</pre>
+        <p>If the actual application count is known (registrar or BSE data), enter it and it replaces the estimate.</p>
+      </div>
+      <div>
+        <h3>Category specifics</h3>
+        <ul>
+          <li><b>Retail (≤ ₹2L):</b> winners get 1 lot. Applying for 13 lots gives the same chance as 1 lot.</li>
+          <li><b>sNII (₹2–10L):</b> winners get the minimum sNII application (just above ₹2L).</li>
+          <li><b>bNII (&gt; ₹10L):</b> winners also get only the minimum NII application (~₹2L worth), so each bNII application "uses up" ~5× its share of the quota in the estimate.</li>
+          <li><b>QIB:</b> proportionate, roughly 1 ÷ subscription of what you applied for.</li>
+          <li><b>SME:</b> Individual Investors apply exactly 2 lots; NII applies more than 2 lots.</li>
+          <li><b>Multiple PANs:</b> P(at least one) = 1 − (1 − p)<sup>n</sup>.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Limits</h3>
+        <ul>
+          <li>Subscription shown during bidding is provisional. Bids can be rejected (UPI mandate not approved, duplicate PAN, above cut-off), which usually makes actual odds a little better.</li>
+          <li>The application count is an estimate unless you enter it; tune the averages under <i>Assumptions</i>.</li>
+          <li>Final allotment is decided by the registrar under the basis of allotment approved by the exchange.</li>
+        </ul>
+      </div>
+    </div>
+    <p class="disclaimer">Educational estimate only, not investment advice. Data comes from public exchange pages and may be delayed or incomplete. Always check the RHP and the official basis of allotment.</p>
+  </section>
+
+  <dialog id="manualDlg">
+    <form id="manualForm" method="dialog">
+      <h2 id="manualTitle">Analyse an IPO manually</h2>
+      <div class="grid2">
+        <label>Company name <input name="name" required></label>
+        <label>Type
+          <select name="type"><option value="MAINBOARD">Mainboard</option><option value="SME">SME</option></select>
+        </label>
+        <label>Upper price band (₹) <input name="priceHigh" type="number" step="0.01" min="0" required></label>
+        <label>Lot size (shares) <input name="lotSize" type="number" min="1" required></label>
+        <label>Issue closes <input name="close" type="date"></label>
+      </div>
+      <p class="hint">From the exchange's category-wise bid details. Fill either <b>shares bid</b> or <b>times subscribed</b>. Leave a category blank if it doesn't apply.</p>
+      <table class="mtable">
+        <thead><tr><th>Category</th><th>Shares offered</th><th>Shares bid</th><th>Times (x)</th><th>Applications <span class="muted">(optional)</span></th></tr></thead>
+        <tbody id="manualRows"></tbody>
+      </table>
+      <div class="dlg-actions">
+        <button type="button" class="btn ghost" id="manualCancel">Cancel</button>
+        <button type="button" class="btn danger ghost" id="manualDelete" hidden>Delete</button>
+        <button type="submit" class="btn" id="manualSave">Save &amp; analyse</button>
+      </div>
+    </form>
+  </dialog>
+
+  <footer class="foot">
+    <span>Built for GitHub Pages · data refreshed by GitHub Actions · <a href="#method">methodology</a></span>
+  </footer>
+
+  <script src="assets/model.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

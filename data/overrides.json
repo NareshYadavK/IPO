@@ -1,0 +1,3 @@
+{
+ "_readme": "Manual corrections keyed by NSE symbol. Fields here override fetched values, e.g. {\"ABCLTD\": {\"lotSize\": 35, \"priceHigh\": 420, \"type\": \"MAINBOARD\"}}. To add an IPO NSE does not list, include name, type, lotSize, priceHigh and categories."
+}
