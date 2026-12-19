@@ -1,154 +1,7 @@
 {
- "updatedAt": "2026-12-18T23:19:01+05:30",
+ "updatedAt": "2026-12-19T13:20:35+05:30",
  "source": "NSE consolidated bid details (nseindia.com)",
  "ipos": [
-  {
-   "symbol": "SILLVERTON",
-   "name": "Sillverton Industries Limited",
-   "series": "EQ",
-   "type": "MAINBOARD",
-   "open": "2026-12-16",
-   "close": "2026-12-18",
-   "status": "Active",
-   "priceLow": 68.0,
-   "priceHigh": 72.0,
-   "lotSize": null,
-   "issueSize": "42367648",
-   "overall": {
-    "offered": 4.23676487,
-    "bid": 2.253343048,
-    "times": 5.3185464531805025
-   },
-   "categories": {
-    "qib": {
-     "label": "Qualified Institutional Buyers(QIBs)",
-     "offered": 11808823.0,
-     "bid": 38100400.0,
-     "times": 3.2264,
-     "applications": null
-    },
-    "nii": {
-     "label": "Non Institutional Investors",
-     "offered": 9167648.0,
-     "bid": 148348512.0,
-     "times": 16.1817,
-     "applications": null
-    },
-    "bnii": {
-     "label": "Non Institutional Investors(Bid amount of more than Ten Lakh Rupees)",
-     "offered": 6111766.0,
-     "bid": 107232944.0,
-     "times": 17.5453,
-     "applications": null
-    },
-    "individual": {
-     "label": "Individuals(Other than RIIs)",
-     "offered": null,
-     "bid": 99899696.0,
-     "times": null,
-     "applications": null
-    },
-    "snii": {
-     "label": "Non Institutional Investors(Bid amount of more than Two Lakh Rupees upto Ten Lakh Rupees)",
-     "offered": 3055882.0,
-     "bid": 41115568.0,
-     "times": 13.4546,
-     "applications": null
-    },
-    "retail": {
-     "label": "Retail Individual Investors(RIIs)",
-     "offered": 21391177.0,
-     "bid": 130358176.0,
-     "times": 6.094,
-     "applications": null
-    },
-    "total": {
-     "label": "Total",
-     "offered": 4.23676487,
-     "bid": 3.168070888,
-     "times": 7.4776,
-     "applications": null
-    }
-   },
-   "updatedAt": "2026-12-18T23:19:01+05:30"
-  },
-  {
-   "symbol": "SVATANTRA",
-   "name": "Svatantra Microfin Limited",
-   "series": "EQ",
-   "type": "MAINBOARD",
-   "open": "2026-12-16",
-   "close": "2026-12-18",
-   "status": "Active",
-   "priceLow": 104.0,
-   "priceHigh": 110.0,
-   "lotSize": null,
-   "issueSize": "142828578",
-   "overall": {
-    "offered": 1.428285788,
-    "bid": 1.432516568,
-    "times": 1.0029621382914
-   },
-   "categories": {
-    "qib": {
-     "label": "Qualified Institutional Buyers(QIBs)",
-     "offered": 40440384.0,
-     "bid": 204775744.0,
-     "times": 5.0636,
-     "applications": null
-    },
-    "nii": {
-     "label": "Non Institutional Investors",
-     "offered": 30330288.0,
-     "bid": 48308696.0,
-     "times": 1.5928,
-     "applications": null
-    },
-    "bnii": {
-     "label": "Non Institutional Investors(Bid amount of more than Ten Lakh Rupees)",
-     "offered": 20220192.0,
-     "bid": 30776800.0,
-     "times": 1.5221,
-     "applications": null
-    },
-    "individual": {
-     "label": "Individuals(Other than RIIs)",
-     "offered": null,
-     "bid": 27523408.0,
-     "times": null,
-     "applications": null
-    },
-    "snii": {
-     "label": "Non Institutional Investors(Bid amount of more than Two Lakh Rupees upto Ten Lakh Rupees)",
-     "offered": 10110096.0,
-     "bid": 17531896.0,
-     "times": 1.7341,
-     "applications": null
-    },
-    "retail": {
-     "label": "Retail Individual Investors(RIIs)",
-     "offered": 70770672.0,
-     "bid": 75712968.0,
-     "times": 1.0698,
-     "applications": null
-    },
-    "employee": {
-     "label": "Employees",
-     "offered": 1287234.0,
-     "bid": 1620168.0,
-     "times": 1.2586,
-     "applications": null
-    },
-    "total": {
-     "label": "Total",
-     "offered": 1.428285788,
-     "bid": 3.304175768,
-     "times": 2.3134,
-     "applications": null
-    }
-   },
-   "updatedAt": "2026-12-18T23:19:01+05:30"
-  },
   {
    "symbol": "APPLCONTNR",
    "name": "APPL Containers Limited",
@@ -217,7 +70,7 @@
      "applications": null
     }
    },
-   "updatedAt": "2026-12-18T23:19:01+05:30"
+   "updatedAt": "2026-12-19T13:20:35+05:30"
   },
   {
    "symbol": "CARLINDIA",
@@ -287,7 +140,7 @@
      "applications": null
     }
    },
-   "updatedAt": "2026-12-18T23:19:01+05:30"
+   "updatedAt": "2026-12-19T13:20:35+05:30"
   },
   {
    "symbol": "HOTELPOLO",
@@ -357,7 +210,7 @@
      "applications": null
     }
    },
-   "updatedAt": "2026-12-18T23:19:01+05:30"
+   "updatedAt": "2026-12-19T13:20:35+05:30"
   },
   {
    "symbol": "UJINPHARMA",
@@ -427,7 +280,7 @@
      "applications": null
     }
    },
-   "updatedAt": "2026-12-18T23:19:01+05:30"
+   "updatedAt": "2026-12-19T13:20:35+05:30"
   },
   {
    "symbol": "HARITIND",
@@ -490,7 +343,7 @@
      "applications": null
     }
    },
-   "updatedAt": "2026-12-18T23:19:01+05:30"
+   "updatedAt": "2026-12-19T13:20:35+05:30"
   },
   {
    "symbol": "ANJALILAB",
@@ -560,7 +413,7 @@
      "applications": null
     }
    },
-   "updatedAt": "2026-12-18T23:19:01+05:30"
+   "updatedAt": "2026-12-19T13:20:35+05:30"
   },
   {
    "symbol": "NDRINVIT",
@@ -592,6 +445,153 @@
      "offered": 28645845.0,
      "bid": 1327361.0,
      "times": 0.05,
+     "applications": null
+    }
+   },
+   "updatedAt": "2026-12-19T13:20:35+05:30"
+  },
+  {
+   "symbol": "SILLVERTON",
+   "name": "Sillverton Industries Limited",
+   "series": "EQ",
+   "type": "MAINBOARD",
+   "open": "2026-12-16",
+   "close": "2026-12-18",
+   "status": "Closed",
+   "priceLow": 68.0,
+   "priceHigh": 72.0,
+   "lotSize": null,
+   "issueSize": "42367648",
+   "overall": {
+    "offered": 4.23676487,
+    "bid": 2.253343048,
+    "times": 5.3185464531805025
+   },
+   "categories": {
+    "qib": {
+     "label": "Qualified Institutional Buyers(QIBs)",
+     "offered": 11808823.0,
+     "bid": 38100400.0,
+     "times": 3.2264,
+     "applications": null
+    },
+    "nii": {
+     "label": "Non Institutional Investors",
+     "offered": 9167648.0,
+     "bid": 148348512.0,
+     "times": 16.1817,
+     "applications": null
+    },
+    "bnii": {
+     "label": "Non Institutional Investors(Bid amount of more than Ten Lakh Rupees)",
+     "offered": 6111766.0,
+     "bid": 107232944.0,
+     "times": 17.5453,
+     "applications": null
+    },
+    "individual": {
+     "label": "Individuals(Other than RIIs)",
+     "offered": null,
+     "bid": 99899696.0,
+     "times": null,
+     "applications": null
+    },
+    "snii": {
+     "label": "Non Institutional Investors(Bid amount of more than Two Lakh Rupees upto Ten Lakh Rupees)",
+     "offered": 3055882.0,
+     "bid": 41115568.0,
+     "times": 13.4546,
+     "applications": null
+    },
+    "retail": {
+     "label": "Retail Individual Investors(RIIs)",
+     "offered": 21391177.0,
+     "bid": 130358176.0,
+     "times": 6.094,
+     "applications": null
+    },
+    "total": {
+     "label": "Total",
+     "offered": 4.23676487,
+     "bid": 3.168070888,
+     "times": 7.4776,
+     "applications": null
+    }
+   },
+   "updatedAt": "2026-12-18T23:19:01+05:30"
+  },
+  {
+   "symbol": "SVATANTRA",
+   "name": "Svatantra Microfin Limited",
+   "series": "EQ",
+   "type": "MAINBOARD",
+   "open": "2026-12-16",
+   "close": "2026-12-18",
+   "status": "Closed",
+   "priceLow": 104.0,
+   "priceHigh": 110.0,
+   "lotSize": null,
+   "issueSize": "142828578",
+   "overall": {
+    "offered": 1.428285788,
+    "bid": 1.432516568,
+    "times": 1.0029621382914
+   },
+   "categories": {
+    "qib": {
+     "label": "Qualified Institutional Buyers(QIBs)",
+     "offered": 40440384.0,
+     "bid": 204775744.0,
+     "times": 5.0636,
+     "applications": null
+    },
+    "nii": {
+     "label": "Non Institutional Investors",
+     "offered": 30330288.0,
+     "bid": 48308696.0,
+     "times": 1.5928,
+     "applications": null
+    },
+    "bnii": {
+     "label": "Non Institutional Investors(Bid amount of more than Ten Lakh Rupees)",
+     "offered": 20220192.0,
+     "bid": 30776800.0,
+     "times": 1.5221,
+     "applications": null
+    },
+    "individual": {
+     "label": "Individuals(Other than RIIs)",
+     "offered": null,
+     "bid": 27523408.0,
+     "times": null,
+     "applications": null
+    },
+    "snii": {
+     "label": "Non Institutional Investors(Bid amount of more than Two Lakh Rupees upto Ten Lakh Rupees)",
+     "offered": 10110096.0,
+     "bid": 17531896.0,
+     "times": 1.7341,
+     "applications": null
+    },
+    "retail": {
+     "label": "Retail Individual Investors(RIIs)",
+     "offered": 70770672.0,
+     "bid": 75712968.0,
+     "times": 1.0698,
+     "applications": null
+    },
+    "employee": {
+     "label": "Employees",
+     "offered": 1287234.0,
+     "bid": 1620168.0,
+     "times": 1.2586,
+     "applications": null
+    },
+    "total": {
+     "label": "Total",
+     "offered": 1.428285788,
+     "bid": 3.304175768,
+     "times": 2.3134,
      "applications": null
     }
    },
