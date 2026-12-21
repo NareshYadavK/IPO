@@ -1,7 +1,259 @@
 {
- "updatedAt": "2026-12-21T17:07:36+05:30",
+ "updatedAt": "2026-12-22T01:57:32+05:30",
  "source": "NSE consolidated bid details (nseindia.com)",
  "ipos": [
+  {
+   "symbol": "ANJALILAB",
+   "name": "Anjali Labtech Limited",
+   "series": "EQ",
+   "type": "MAINBOARD",
+   "open": "2026-12-18",
+   "close": "2026-12-22",
+   "status": "Active",
+   "priceLow": 512.0,
+   "priceHigh": 539.0,
+   "lotSize": null,
+   "issueSize": "15039062",
+   "overall": {
+    "offered": 1.50390627,
+    "bid": 1.500393248,
+    "times": 9.976641096366249
+   },
+   "categories": {
+    "qib": {
+     "label": "Qualified Institutional Buyers(QIBs)",
+     "offered": 4296875.0,
+     "bid": 932553.0,
+     "times": 0.217,
+     "applications": null
+    },
+    "nii": {
+     "label": "Non Institutional Investors",
+     "offered": 3222656.0,
+     "bid": 139988736.0,
+     "times": 43.4389,
+     "applications": null
+    },
+    "bnii": {
+     "label": "Non Institutional Investors(Bid amount of more than Ten Lakh Rupees)",
+     "offered": 2148438.0,
+     "bid": 87640866.0,
+     "times": 40.7928,
+     "applications": null
+    },
+    "individual": {
+     "label": "Individuals(Other than RIIs)",
+     "offered": null,
+     "bid": 84656502.0,
+     "times": null,
+     "applications": null
+    },
+    "snii": {
+     "label": "Non Institutional Investors(Bid amount of more than Two Lakh Rupees upto Ten Lakh Rupees)",
+     "offered": 1074218.0,
+     "bid": 52347870.0,
+     "times": 48.7311,
+     "applications": null
+    },
+    "retail": {
+     "label": "Retail Individual Investors(RIIs)",
+     "offered": 7519531.0,
+     "bid": 85354182.0,
+     "times": 11.351,
+     "applications": null
+    },
+    "total": {
+     "label": "Total",
+     "offered": 1.50390627,
+     "bid": 2.262754718,
+     "times": 15.0459,
+     "applications": null
+    }
+   },
+   "updatedAt": "2026-12-22T01:57:32+05:30"
+  },
+  {
+   "symbol": "NDRINVIT",
+   "name": "NDR InvIT Trust",
+   "series": "IV",
+   "type": "MAINBOARD",
+   "open": "2026-12-18",
+   "close": "2026-12-22",
+   "status": "Active",
+   "priceLow": 144.0,
+   "priceHigh": 145.0,
+   "lotSize": null,
+   "issueSize": "28645845",
+   "overall": {
+    "offered": 2.86458457,
+    "bid": 1941241.0,
+    "times": 0.06776693094583176
+   },
+   "categories": {
+    "individual": {
+     "label": "Individuals Investors / NRI and HUF",
+     "offered": null,
+     "bid": 3029436.0,
+     "times": null,
+     "applications": null
+    },
+    "total": {
+     "label": "Total",
+     "offered": 28645845.0,
+     "bid": 6996584.0,
+     "times": 0.24,
+     "applications": null
+    }
+   },
+   "updatedAt": "2026-12-22T01:57:32+05:30"
+  },
+  {
+   "symbol": "ECOFUEL",
+   "name": "Eco Fuel Systems (India) Limited",
+   "series": "SME",
+   "type": "SME",
+   "open": "2026-12-21",
+   "close": "2026-12-23",
+   "status": "Active",
+   "priceLow": 102.0,
+   "priceHigh": 108.0,
+   "lotSize": null,
+   "issueSize": "6002400",
+   "overall": {
+    "offered": 6002400.0,
+    "bid": 2474400.0,
+    "times": 0.41
+   },
+   "categories": {
+    "qib": {
+     "label": "Qualified Institutional Buyers(QIBs)",
+     "offered": 0.0,
+     "bid": 195600.0,
+     "times": 0.0,
+     "applications": null
+    },
+    "nii": {
+     "label": "Non Institutional Investors",
+     "offered": 0.0,
+     "bid": 1930800.0,
+     "times": 0.0,
+     "applications": null
+    },
+    "bnii": {
+     "label": "Non Institutional Investors(Bid amount of more than Ten Lakh Rupees)",
+     "offered": 0.0,
+     "bid": 1293600.0,
+     "times": 0.0,
+     "applications": null
+    },
+    "individual": {
+     "label": "Individuals(Other than RIIs)",
+     "offered": null,
+     "bid": 1293600.0,
+     "times": null,
+     "applications": null
+    },
+    "snii": {
+     "label": "Non Institutional Investors(Bid amount of more than Two Lakh Rupees upto Ten Lakh Rupees)",
+     "offered": 0.0,
+     "bid": 637200.0,
+     "times": 0.0,
+     "applications": null
+    },
+    "total": {
+     "label": "Total",
+     "offered": 0.0,
+     "bid": 2126400.0,
+     "times": 0.0,
+     "applications": null
+    }
+   },
+   "updatedAt": "2026-12-22T01:57:32+05:30"
+  },
+  {
+   "symbol": "KBUILD",
+   "name": "Krishna Buildspace Limited",
+   "series": "EQ",
+   "type": "MAINBOARD",
+   "open": "2026-12-22",
+   "close": "2026-12-24",
+   "status": "Active",
+   "priceLow": 129.0,
+   "priceHigh": 136.0,
+   "lotSize": null,
+   "issueSize": "6930000",
+   "overall": {
+    "offered": 0.0,
+    "bid": 0.0,
+    "times": 0.0
+   },
+   "categories": {
+    "total": {
+     "label": "Total",
+     "offered": 0.0,
+     "bid": 0.0,
+     "times": 0.0,
+     "applications": null
+    }
+   },
+   "updatedAt": "2026-12-22T01:57:32+05:30"
+  },
+  {
+   "symbol": "SDE",
+   "name": "Sagar Defence Engineering Limited",
+   "series": "EQ",
+   "type": "MAINBOARD",
+   "open": "2026-12-22",
+   "close": "2026-12-24",
+   "status": "Active",
+   "priceLow": 93.0,
+   "priceHigh": 98.0,
+   "lotSize": null,
+   "issueSize": "204458873",
+   "overall": {
+    "offered": 0.0,
+    "bid": 0.0,
+    "times": 0.0
+   },
+   "categories": {
+    "total": {
+     "label": "Total",
+     "offered": 0.0,
+     "bid": 0.0,
+     "times": 0.0,
+     "applications": null
+    }
+   },
+   "updatedAt": "2026-12-22T01:57:32+05:30"
+  },
+  {
+   "symbol": "SUPREET",
+   "name": "Supreet Chemicals Limited",
+   "series": "EQ",
+   "type": "MAINBOARD",
+   "open": "2026-12-22",
+   "close": "2026-12-24",
+   "status": "Active",
+   "priceLow": 134.0,
+   "priceHigh": 142.0,
+   "lotSize": null,
+   "issueSize": "20895523",
+   "overall": {
+    "offered": 0.0,
+    "bid": 0.0,
+    "times": 0.0
+   },
+   "categories": {
+    "total": {
+     "label": "Total",
+     "offered": 0.0,
+     "bid": 0.0,
+     "times": 0.0,
+     "applications": null
+    }
+   },
+   "updatedAt": "2026-12-22T01:57:32+05:30"
+  },
   {
    "symbol": "APPLCONTNR",
    "name": "APPL Containers Limited",
@@ -9,7 +261,7 @@
    "type": "MAINBOARD",
    "open": "2026-12-17",
    "close": "2026-12-21",
-   "status": "Active",
+   "status": "Closed",
    "priceLow": 774.0,
    "priceHigh": 819.0,
    "lotSize": null,
@@ -79,7 +331,7 @@
    "type": "MAINBOARD",
    "open": "2026-12-17",
    "close": "2026-12-21",
-   "status": "Active",
+   "status": "Closed",
    "priceLow": 404.0,
    "priceHigh": 425.0,
    "lotSize": null,
@@ -149,7 +401,7 @@
    "type": "MAINBOARD",
    "open": "2026-12-17",
    "close": "2026-12-21",
-   "status": "Active",
+   "status": "Closed",
    "priceLow": 255.0,
    "priceHigh": 268.0,
    "lotSize": null,
@@ -219,7 +471,7 @@
    "type": "MAINBOARD",
    "open": "2026-12-17",
    "close": "2026-12-21",
-   "status": "Active",
+   "status": "Closed",
    "priceLow": 145.0,
    "priceHigh": 153.0,
    "lotSize": null,
@@ -289,7 +541,7 @@
    "type": "SME",
    "open": "2026-12-17",
    "close": "2026-12-21",
-   "status": "Active",
+   "status": "Closed",
    "priceLow": 114.0,
    "priceHigh": 120.0,
    "lotSize": null,
@@ -339,174 +591,6 @@
      "label": "Total",
      "offered": 0.0,
      "bid": 2.17087,
-     "times": 0.0,
-     "applications": null
-    }
-   },
-   "updatedAt": "2026-12-21T17:07:36+05:30"
-  },
-  {
-   "symbol": "ANJALILAB",
-   "name": "Anjali Labtech Limited",
-   "series": "EQ",
-   "type": "MAINBOARD",
-   "open": "2026-12-18",
-   "close": "2026-12-22",
-   "status": "Active",
-   "priceLow": 512.0,
-   "priceHigh": 539.0,
-   "lotSize": null,
-   "issueSize": "15039062",
-   "overall": {
-    "offered": 1.50390627,
-    "bid": 1.500393248,
-    "times": 9.976641096366249
-   },
-   "categories": {
-    "qib": {
-     "label": "Qualified Institutional Buyers(QIBs)",
-     "offered": 4296875.0,
-     "bid": 932553.0,
-     "times": 0.217,
-     "applications": null
-    },
-    "nii": {
-     "label": "Non Institutional Investors",
-     "offered": 3222656.0,
-     "bid": 139988736.0,
-     "times": 43.4389,
-     "applications": null
-    },
-    "bnii": {
-     "label": "Non Institutional Investors(Bid amount of more than Ten Lakh Rupees)",
-     "offered": 2148438.0,
-     "bid": 87640866.0,
-     "times": 40.7928,
-     "applications": null
-    },
-    "individual": {
-     "label": "Individuals(Other than RIIs)",
-     "offered": null,
-     "bid": 84656502.0,
-     "times": null,
-     "applications": null
-    },
-    "snii": {
-     "label": "Non Institutional Investors(Bid amount of more than Two Lakh Rupees upto Ten Lakh Rupees)",
-     "offered": 1074218.0,
-     "bid": 52347870.0,
-     "times": 48.7311,
-     "applications": null
-    },
-    "retail": {
-     "label": "Retail Individual Investors(RIIs)",
-     "offered": 7519531.0,
-     "bid": 85354182.0,
-     "times": 11.351,
-     "applications": null
-    },
-    "total": {
-     "label": "Total",
-     "offered": 1.50390627,
-     "bid": 2.262754718,
-     "times": 15.0459,
-     "applications": null
-    }
-   },
-   "updatedAt": "2026-12-21T17:07:36+05:30"
-  },
-  {
-   "symbol": "NDRINVIT",
-   "name": "NDR InvIT Trust",
-   "series": "IV",
-   "type": "MAINBOARD",
-   "open": "2026-12-18",
-   "close": "2026-12-22",
-   "status": "Active",
-   "priceLow": 144.0,
-   "priceHigh": 145.0,
-   "lotSize": null,
-   "issueSize": "28645845",
-   "overall": {
-    "offered": 2.86458457,
-    "bid": 1941241.0,
-    "times": 0.06776693094583176
-   },
-   "categories": {
-    "individual": {
-     "label": "Individuals Investors / NRI and HUF",
-     "offered": null,
-     "bid": 2694480.0,
-     "times": null,
-     "applications": null
-    },
-    "total": {
-     "label": "Total",
-     "offered": 28645845.0,
-     "bid": 6580464.0,
-     "times": 0.23,
-     "applications": null
-    }
-   },
-   "updatedAt": "2026-12-21T17:07:36+05:30"
-  },
-  {
-   "symbol": "ECOFUEL",
-   "name": "Eco Fuel Systems (India) Limited",
-   "series": "SME",
-   "type": "SME",
-   "open": "2026-12-21",
-   "close": "2026-12-23",
-   "status": "Active",
-   "priceLow": 102.0,
-   "priceHigh": 108.0,
-   "lotSize": null,
-   "issueSize": "6002400",
-   "overall": {
-    "offered": 6002400.0,
-    "bid": 2474400.0,
-    "times": 0.41
-   },
-   "categories": {
-    "qib": {
-     "label": "Qualified Institutional Buyers(QIBs)",
-     "offered": 0.0,
-     "bid": 195600.0,
-     "times": 0.0,
-     "applications": null
-    },
-    "nii": {
-     "label": "Non Institutional Investors",
-     "offered": 0.0,
-     "bid": 1930800.0,
-     "times": 0.0,
-     "applications": null
-    },
-    "bnii": {
-     "label": "Non Institutional Investors(Bid amount of more than Ten Lakh Rupees)",
-     "offered": 0.0,
-     "bid": 1293600.0,
-     "times": 0.0,
-     "applications": null
-    },
-    "individual": {
-     "label": "Individuals(Other than RIIs)",
-     "offered": null,
-     "bid": 1293600.0,
-     "times": null,
-     "applications": null
-    },
-    "snii": {
-     "label": "Non Institutional Investors(Bid amount of more than Two Lakh Rupees upto Ten Lakh Rupees)",
-     "offered": 0.0,
-     "bid": 637200.0,
-     "times": 0.0,
-     "applications": null
-    },
-    "total": {
-     "label": "Total",
-     "offered": 0.0,
-     "bid": 2126400.0,
      "times": 0.0,
      "applications": null
     }
