@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T16:45:19+05:30",
+ "updatedAt": "2026-12-25T14:27:16+05:30",
  "source": "NSE consolidated bid details (nseindia.com)",
  "ipos": [
   {
@@ -9,7 +9,7 @@
    "type": "MAINBOARD",
    "open": "2026-12-22",
    "close": "2026-12-24",
-   "status": "Active",
+   "status": "Closed",
    "priceLow": 129.0,
    "priceHigh": 136.0,
    "lotSize": null,
@@ -79,7 +79,7 @@
    "type": "MAINBOARD",
    "open": "2026-12-22",
    "close": "2026-12-24",
-   "status": "Active",
+   "status": "Closed",
    "priceLow": 93.0,
    "priceHigh": 98.0,
    "lotSize": null,
@@ -156,7 +156,7 @@
    "type": "MAINBOARD",
    "open": "2026-12-22",
    "close": "2026-12-24",
-   "status": "Active",
+   "status": "Closed",
    "priceLow": 134.0,
    "priceHigh": 142.0,
    "lotSize": null,
