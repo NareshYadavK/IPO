@@ -1,7 +1,287 @@
 {
- "updatedAt": "2026-12-27T14:15:55+05:30",
+ "updatedAt": "2026-12-28T15:14:18+05:30",
  "source": "NSE consolidated bid details (nseindia.com)",
  "ipos": [
+  {
+   "symbol": "OSWALCABLE",
+   "name": "Oswal Cables Limited",
+   "series": "EQ",
+   "type": "MAINBOARD",
+   "open": "2026-12-28",
+   "close": "2026-12-30",
+   "status": "Active",
+   "priceLow": 100.0,
+   "priceHigh": 106.0,
+   "lotSize": null,
+   "issueSize": "29685953",
+   "overall": {
+    "offered": 2.96859537,
+    "bid": 5548773.0,
+    "times": 0.18691577797755052
+   },
+   "categories": {
+    "qib": {
+     "label": "Qualified Institutional Buyers(QIBs)",
+     "offered": 8317953.0,
+     "bid": 3948.0,
+     "times": 0.0005,
+     "applications": null
+    },
+    "nii": {
+     "label": "Non Institutional Investors",
+     "offered": 6410400.0,
+     "bid": 2054793.0,
+     "times": 0.3205,
+     "applications": null
+    },
+    "bnii": {
+     "label": "Non Institutional Investors(Bid amount of more than Ten Lakh Rupees)",
+     "offered": 4273600.0,
+     "bid": 1208793.0,
+     "times": 0.2829,
+     "applications": null
+    },
+    "individual": {
+     "label": "Individuals(Other than RIIs)",
+     "offered": null,
+     "bid": 1150983.0,
+     "times": null,
+     "applications": null
+    },
+    "snii": {
+     "label": "Non Institutional Investors(Bid amount of more than Two Lakh Rupees upto Ten Lakh Rupees)",
+     "offered": 2136800.0,
+     "bid": 846000.0,
+     "times": 0.3959,
+     "applications": null
+    },
+    "retail": {
+     "label": "Retail Individual Investors(RIIs)",
+     "offered": 14957600.0,
+     "bid": 7167312.0,
+     "times": 0.4792,
+     "applications": null
+    },
+    "total": {
+     "label": "Total",
+     "offered": 2.96859537,
+     "bid": 9226053.0,
+     "times": 0.3108,
+     "applications": null
+    }
+   },
+   "updatedAt": "2026-12-28T15:14:18+05:30"
+  },
+  {
+   "symbol": "SFIL",
+   "name": "Shriram Food Industry Limited",
+   "series": "EQ",
+   "type": "MAINBOARD",
+   "open": "2026-12-28",
+   "close": "2026-12-30",
+   "status": "Active",
+   "priceLow": 52.0,
+   "priceHigh": 57.0,
+   "lotSize": null,
+   "issueSize": "26400000",
+   "overall": {
+    "offered": 2.647,
+    "bid": 4.861747,
+    "times": 1.8415681818181817
+   },
+   "categories": {
+    "qib": {
+     "label": "Qualified Institutional Buyers(QIBs)",
+     "offered": 263000.0,
+     "bid": 3998020.0,
+     "times": 15.2016,
+     "applications": null
+    },
+    "nii": {
+     "label": "Non Institutional Investors",
+     "offered": 7627000.0,
+     "bid": 46871500.0,
+     "times": 6.1455,
+     "applications": null
+    },
+    "bnii": {
+     "label": "Non Institutional Investors(Bid amount of more than Ten Lakh Rupees)",
+     "offered": 5084667.0,
+     "bid": 44713240.0,
+     "times": 8.7937,
+     "applications": null
+    },
+    "individual": {
+     "label": "Individuals(Other than RIIs)",
+     "offered": null,
+     "bid": 42697720.0,
+     "times": null,
+     "applications": null
+    },
+    "snii": {
+     "label": "Non Institutional Investors(Bid amount of more than Two Lakh Rupees upto Ten Lakh Rupees)",
+     "offered": 2542333.0,
+     "bid": 2158260.0,
+     "times": 0.8489,
+     "applications": null
+    },
+    "retail": {
+     "label": "Retail Individual Investors(RIIs)",
+     "offered": 18410000.0,
+     "bid": 6899620.0,
+     "times": 0.3748,
+     "applications": null
+    },
+    "employee": {
+     "label": "Employees",
+     "offered": 100000.0,
+     "bid": 104260.0,
+     "times": 1.0426,
+     "applications": null
+    },
+    "total": {
+     "label": "Total",
+     "offered": 2.647,
+     "bid": 5.787347,
+     "times": 2.1922,
+     "applications": null
+    }
+   },
+   "updatedAt": "2026-12-28T15:14:18+05:30"
+  },
+  {
+   "symbol": "TRANSLINE",
+   "name": "Transline Technologies Limited",
+   "series": "EQ",
+   "type": "MAINBOARD",
+   "open": "2026-12-28",
+   "close": "2026-12-30",
+   "status": "Active",
+   "priceLow": 252.0,
+   "priceHigh": 265.0,
+   "lotSize": null,
+   "issueSize": "11334050",
+   "overall": {
+    "offered": 1.1334057,
+    "bid": 1.1289327,
+    "times": 0.9960534848531637
+   },
+   "categories": {
+    "qib": {
+     "label": "Qualified Institutional Buyers(QIBs)",
+     "offered": 3238300.0,
+     "bid": 2017008.0,
+     "times": 0.6229,
+     "applications": null
+    },
+    "nii": {
+     "label": "Non Institutional Investors",
+     "offered": 2428725.0,
+     "bid": 9250192.0,
+     "times": 3.8087,
+     "applications": null
+    },
+    "bnii": {
+     "label": "Non Institutional Investors(Bid amount of more than Ten Lakh Rupees)",
+     "offered": 1619150.0,
+     "bid": 8529136.0,
+     "times": 5.2677,
+     "applications": null
+    },
+    "individual": {
+     "label": "Individuals(Other than RIIs)",
+     "offered": null,
+     "bid": 7319424.0,
+     "times": null,
+     "applications": null
+    },
+    "snii": {
+     "label": "Non Institutional Investors(Bid amount of more than Two Lakh Rupees upto Ten Lakh Rupees)",
+     "offered": 809575.0,
+     "bid": 721056.0,
+     "times": 0.8907,
+     "applications": null
+    },
+    "retail": {
+     "label": "Retail Individual Investors(RIIs)",
+     "offered": 5667025.0,
+     "bid": 2909312.0,
+     "times": 0.5134,
+     "applications": null
+    },
+    "total": {
+     "label": "Total",
+     "offered": 1.1334057,
+     "bid": 1.41765127,
+     "times": 1.2508,
+     "applications": null
+    }
+   },
+   "updatedAt": "2026-12-28T15:14:18+05:30"
+  },
+  {
+   "symbol": "CONCEPTIA",
+   "name": "Conceptia Technologies Limited",
+   "series": "SME",
+   "type": "SME",
+   "open": "2026-12-28",
+   "close": "2026-12-30",
+   "status": "Active",
+   "priceLow": 77.0,
+   "priceHigh": 81.0,
+   "lotSize": null,
+   "issueSize": "1865600",
+   "overall": {
+    "offered": 1865600.0,
+    "bid": 47086400.0,
+    "times": 25.24
+   },
+   "categories": {
+    "qib": {
+     "label": "Qualified Institutional Buyers(QIBs)",
+     "offered": 0.0,
+     "bid": 4800.0,
+     "times": 0.0,
+     "applications": null
+    },
+    "nii": {
+     "label": "Non Institutional Investors",
+     "offered": 0.0,
+     "bid": 14156800.0,
+     "times": 0.0,
+     "applications": null
+    },
+    "bnii": {
+     "label": "Non Institutional Investors(Bid amount of more than Ten Lakh Rupees)",
+     "offered": 0.0,
+     "bid": 10276800.0,
+     "times": 0.0,
+     "applications": null
+    },
+    "individual": {
+     "label": "Individuals(Other than RIIs)",
+     "offered": null,
+     "bid": 10116800.0,
+     "times": null,
+     "applications": null
+    },
+    "snii": {
+     "label": "Non Institutional Investors(Bid amount of more than Two Lakh Rupees upto Ten Lakh Rupees)",
+     "offered": 0.0,
+     "bid": 3880000.0,
+     "times": 0.0,
+     "applications": null
+    },
+    "total": {
+     "label": "Total",
+     "offered": 0.0,
+     "bid": 1.416167,
+     "times": 0.0,
+     "applications": null
+    }
+   },
+   "updatedAt": "2026-12-28T15:14:18+05:30"
+  },
   {
    "symbol": "KBUILD",
    "name": "Krishna Buildspace Limited",
