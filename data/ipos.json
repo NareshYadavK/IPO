@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T14:46:41+05:30",
+ "updatedAt": "2026-12-30T17:09:23+05:30",
  "source": "NSE consolidated bid details (nseindia.com)",
  "ipos": [
   {
@@ -16,61 +16,61 @@
    "issueSize": "29685953",
    "overall": {
     "offered": 2.96859537,
-    "bid": 7.19617477,
-    "times": 2.4241009544143655
+    "bid": 1.083473618,
+    "times": 3.64978550629653
    },
    "categories": {
     "qib": {
      "label": "Qualified Institutional Buyers(QIBs)",
      "offered": 8317953.0,
-     "bid": 5556951.0,
-     "times": 0.6681,
+     "bid": 11942982.0,
+     "times": 1.4358,
      "applications": null
     },
     "nii": {
      "label": "Non Institutional Investors",
      "offered": 6410400.0,
-     "bid": 53825058.0,
-     "times": 8.3965,
+     "bid": 89813898.0,
+     "times": 14.0107,
      "applications": null
     },
     "bnii": {
      "label": "Non Institutional Investors(Bid amount of more than Ten Lakh Rupees)",
      "offered": 4273600.0,
-     "bid": 34447287.0,
-     "times": 8.0605,
+     "bid": 61114899.0,
+     "times": 14.3006,
      "applications": null
     },
     "individual": {
      "label": "Individuals(Other than RIIs)",
      "offered": null,
-     "bid": 32901786.0,
+     "bid": 56849085.0,
      "times": null,
      "applications": null
     },
     "snii": {
      "label": "Non Institutional Investors(Bid amount of more than Two Lakh Rupees upto Ten Lakh Rupees)",
      "offered": 2136800.0,
-     "bid": 19377771.0,
-     "times": 9.0686,
+     "bid": 28698999.0,
+     "times": 13.4308,
      "applications": null
     },
     "retail": {
      "label": "Retail Individual Investors(RIIs)",
      "offered": 14957600.0,
-     "bid": 55940904.0,
-     "times": 3.74,
+     "bid": 73093554.0,
+     "times": 4.8867,
      "applications": null
     },
     "total": {
      "label": "Total",
      "offered": 2.96859537,
-     "bid": 1.153229138,
-     "times": 3.8848,
+     "bid": 1.748504348,
+     "times": 5.89,
      "applications": null
     }
    },
-   "updatedAt": "2026-12-30T14:46:41+05:30"
+   "updatedAt": "2026-12-30T17:09:23+05:30"
   },
   {
    "symbol": "SFIL",
@@ -86,68 +86,68 @@
    "issueSize": "26400000",
    "overall": {
     "offered": 2.647,
-    "bid": 2.0362558,
-    "times": 7.713087121212121
+    "bid": 2.41354368,
+    "times": 9.142210606060607
    },
    "categories": {
     "qib": {
      "label": "Qualified Institutional Buyers(QIBs)",
      "offered": 263000.0,
-     "bid": 4970940.0,
-     "times": 18.9009,
+     "bid": 6057480.0,
+     "times": 23.0322,
      "applications": null
     },
     "nii": {
      "label": "Non Institutional Investors",
      "offered": 7627000.0,
-     "bid": 163938840.0,
-     "times": 21.4945,
+     "bid": 188255860.0,
+     "times": 24.6828,
      "applications": null
     },
     "bnii": {
      "label": "Non Institutional Investors(Bid amount of more than Ten Lakh Rupees)",
      "offered": 5084667.0,
-     "bid": 136753760.0,
-     "times": 26.8953,
+     "bid": 152399520.0,
+     "times": 29.9724,
      "applications": null
     },
     "individual": {
      "label": "Individuals(Other than RIIs)",
      "offered": null,
-     "bid": 130112840.0,
+     "bid": 145081820.0,
      "times": null,
      "applications": null
     },
     "snii": {
      "label": "Non Institutional Investors(Bid amount of more than Two Lakh Rupees upto Ten Lakh Rupees)",
      "offered": 2542333.0,
-     "bid": 27185080.0,
-     "times": 10.693,
+     "bid": 35856340.0,
+     "times": 14.1037,
      "applications": null
     },
     "retail": {
      "label": "Retail Individual Investors(RIIs)",
      "offered": 18410000.0,
-     "bid": 102172980.0,
-     "times": 5.5499,
+     "bid": 135052580.0,
+     "times": 7.3358,
      "applications": null
     },
     "employee": {
      "label": "Employees",
      "offered": 100000.0,
-     "bid": 766220.0,
-     "times": 7.6622,
+     "bid": 924300.0,
+     "times": 9.243,
      "applications": null
     },
     "total": {
      "label": "Total",
      "offered": 2.647,
-     "bid": 2.71848988,
-     "times": 10.2973,
+     "bid": 3.30290228,
+     "times": 12.511,
      "applications": null
     }
    },
-   "updatedAt": "2026-12-30T14:46:41+05:30"
+   "updatedAt": "2026-12-30T17:09:23+05:30"
   },
   {
    "symbol": "TRANSLINE",
@@ -163,61 +163,61 @@
    "issueSize": "11334050",
    "overall": {
     "offered": 1.1334057,
-    "bid": 7.35297927,
-    "times": 6.487512583763086
+    "bid": 1.019020248,
+    "times": 8.990786523793348
    },
    "categories": {
     "qib": {
      "label": "Qualified Institutional Buyers(QIBs)",
      "offered": 3238300.0,
-     "bid": 3949120.0,
-     "times": 1.2195,
+     "bid": 5295080.0,
+     "times": 1.6351,
      "applications": null
     },
     "nii": {
      "label": "Non Institutional Investors",
      "offered": 2428725.0,
-     "bid": 63898128.0,
-     "times": 26.3093,
+     "bid": 88463704.0,
+     "times": 36.4239,
      "applications": null
     },
     "bnii": {
      "label": "Non Institutional Investors(Bid amount of more than Ten Lakh Rupees)",
      "offered": 1619150.0,
-     "bid": 49782320.0,
-     "times": 30.746,
+     "bid": 68942216.0,
+     "times": 42.5793,
      "applications": null
     },
     "individual": {
      "label": "Individuals(Other than RIIs)",
      "offered": null,
-     "bid": 46672584.0,
+     "bid": 65089584.0,
      "times": null,
      "applications": null
     },
     "snii": {
      "label": "Non Institutional Investors(Bid amount of more than Two Lakh Rupees upto Ten Lakh Rupees)",
      "offered": 809575.0,
-     "bid": 14115808.0,
-     "times": 17.4361,
+     "bid": 19521488.0,
+     "times": 24.1133,
      "applications": null
     },
     "retail": {
      "label": "Retail Individual Investors(RIIs)",
      "offered": 5667025.0,
-     "bid": 31833592.0,
-     "times": 5.6173,
+     "bid": 44487520.0,
+     "times": 7.8502,
      "applications": null
     },
     "total": {
      "label": "Total",
      "offered": 1.1334057,
-     "bid": 9.9680847,
-     "times": 8.7948,
+     "bid": 1.382463048,
+     "times": 12.1974,
      "applications": null
     }
    },
-   "updatedAt": "2026-12-30T14:46:41+05:30"
+   "updatedAt": "2026-12-30T17:09:23+05:30"
   },
   {
    "symbol": "CONCEPTIA",
@@ -233,54 +233,54 @@
    "issueSize": "1865600",
    "overall": {
     "offered": 1865600.0,
-    "bid": 1323265600.0,
-    "times": 709.3
+    "bid": 1799246400.0,
+    "times": 964.43
    },
    "categories": {
     "qib": {
      "label": "Qualified Institutional Buyers(QIBs)",
      "offered": 0.0,
-     "bid": 52276800.0,
+     "bid": 117913600.0,
      "times": 0.0,
      "applications": null
     },
     "nii": {
      "label": "Non Institutional Investors",
      "offered": 0.0,
-     "bid": 542272000.0,
+     "bid": 747707200.0,
      "times": 0.0,
      "applications": null
     },
     "bnii": {
      "label": "Non Institutional Investors(Bid amount of more than Ten Lakh Rupees)",
      "offered": 0.0,
-     "bid": 441468800.0,
+     "bid": 612292800.0,
      "times": 0.0,
      "applications": null
     },
     "individual": {
      "label": "Individuals(Other than RIIs)",
      "offered": null,
-     "bid": 433996800.0,
+     "bid": 600988800.0,
      "times": null,
      "applications": null
     },
     "snii": {
      "label": "Non Institutional Investors(Bid amount of more than Two Lakh Rupees upto Ten Lakh Rupees)",
      "offered": 0.0,
-     "bid": 100803200.0,
+     "bid": 135414400.0,
      "times": 0.0,
      "applications": null
     },
     "total": {
      "label": "Total",
      "offered": 0.0,
-     "bid": 5.9454888,
+     "bid": 8.6562088,
      "times": 0.0,
      "applications": null
     }
    },
-   "updatedAt": "2026-12-30T14:46:41+05:30"
+   "updatedAt": "2026-12-30T17:09:23+05:30"
   },
   {
    "symbol": "KBUILD",
