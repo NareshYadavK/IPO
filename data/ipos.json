@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T17:51:09+05:30",
+ "updatedAt": "2027-01-02T01:48:23+05:30",
  "source": "NSE consolidated bid details (nseindia.com)",
  "ipos": [
   {
@@ -561,111 +561,6 @@
     }
    },
    "updatedAt": "2026-12-23T23:28:33+05:30"
-  },
-  {
-   "symbol": "ANJALILAB",
-   "name": "Anjali Labtech Limited",
-   "series": "EQ",
-   "type": "MAINBOARD",
-   "open": "2026-12-18",
-   "close": "2026-12-22",
-   "status": "Closed",
-   "priceLow": 512.0,
-   "priceHigh": 539.0,
-   "lotSize": null,
-   "issueSize": "15039062",
-   "overall": {
-    "offered": 1.50390627,
-    "bid": 9.310012298,
-    "times": 61.90553832413218
-   },
-   "categories": {
-    "qib": {
-     "label": "Qualified Institutional Buyers(QIBs)",
-     "offered": 4296875.0,
-     "bid": 973595997.0,
-     "times": 226.5823,
-     "applications": null
-    },
-    "nii": {
-     "label": "Non Institutional Investors",
-     "offered": 3222656.0,
-     "bid": 390043458.0,
-     "times": 121.0317,
-     "applications": null
-    },
-    "bnii": {
-     "label": "Non Institutional Investors(Bid amount of more than Ten Lakh Rupees)",
-     "offered": 2148438.0,
-     "bid": 273453840.0,
-     "times": 127.2803,
-     "applications": null
-    },
-    "individual": {
-     "label": "Individuals(Other than RIIs)",
-     "offered": null,
-     "bid": 256059873.0,
-     "times": null,
-     "applications": null
-    },
-    "snii": {
-     "label": "Non Institutional Investors(Bid amount of more than Two Lakh Rupees upto Ten Lakh Rupees)",
-     "offered": 1074218.0,
-     "bid": 116589618.0,
-     "times": 108.5344,
-     "applications": null
-    },
-    "retail": {
-     "label": "Retail Individual Investors(RIIs)",
-     "offered": 7519531.0,
-     "bid": 189487647.0,
-     "times": 25.1994,
-     "applications": null
-    },
-    "total": {
-     "label": "Total",
-     "offered": 1.50390627,
-     "bid": 1.5531271029,
-     "times": 103.2729,
-     "applications": null
-    }
-   },
-   "updatedAt": "2026-12-22T23:32:22+05:30"
-  },
-  {
-   "symbol": "NDRINVIT",
-   "name": "NDR InvIT Trust",
-   "series": "IV",
-   "type": "MAINBOARD",
-   "open": "2026-12-18",
-   "close": "2026-12-22",
-   "status": "Closed",
-   "priceLow": 144.0,
-   "priceHigh": 145.0,
-   "lotSize": null,
-   "issueSize": "28645845",
-   "overall": {
-    "offered": 2.86458457,
-    "bid": 1.576937,
-    "times": 0.55049170307247
-   },
-   "categories": {
-    "individual": {
-     "label": "Individuals Investors / NRI and HUF",
-     "offered": null,
-     "bid": 5966069.0,
-     "times": null,
-     "applications": null
-    },
-    "total": {
-     "label": "Total",
-     "offered": 28645845.0,
-     "bid": 36935903.0,
-     "times": 1.29,
-     "applications": null
-    }
-   },
-   "updatedAt": "2026-12-22T23:32:22+05:30"
   }
  ]
 }
